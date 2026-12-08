@@ -65,6 +65,19 @@ export const projects = [
     imageCaption: "Uygulama ekranı",
   },
   {
+    id: "secure-multi-agent",
+    title: "Güvenli Multi-Agent Veri Analizi Ekibi",
+    category: "Yapay zekâ · Multi-agent",
+    summary:
+      "Herhangi bir CSV dosyasını analiz eden dört ajanlı CrewAI ekibi. Ajanlar Python kodu yazar; kod internete kapalı, veriyi yalnızca okuyabilen ve kaynakları sınırlı bir Docker kutusunda çalışır. Kalite kontrol ajanı yorumları gerçek sayılarla karşılaştırır, sonuçlar tek bir HTML panoda toplanır.",
+    technologies: ["Python", "CrewAI", "Gemini API", "Docker", "Pandas"],
+    repository: "https://github.com/eren123H/secure-multi-agent",
+    image: "./projects/secure-multi-agent.webp",
+    imageAlt:
+      "Ajan ekibinin Netflix veri setiyle ürettiği analiz panosunun üst kısmı",
+    imageCaption: "Ajanların ürettiği pano",
+  },
+  {
     id: "national-team",
     title: "Türkiye A Milli Takımı Veri Analizi",
     category: "Veri analizi · Ekip projesi",
