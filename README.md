@@ -24,7 +24,7 @@ The production output is in `dist/` and uses `/portfolio/` as its base path. The
 
 The `.github/workflows/deploy.yml` workflow runs tests, builds the application and publishes `dist/` when `main` changes. GitHub Pages must use **GitHub Actions** as its source. The public URL is https://eren123h.github.io/portfolio/.
 
-Original static-portfolio files remain in the repository for reference; only the Vite build output is published by the new workflow. Local QA screenshots in `docs/*.jpg` are not committed.
+Only the Vite build output is published.
 
 ## Prototype scope
 
