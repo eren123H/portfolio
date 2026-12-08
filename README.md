@@ -1,59 +1,55 @@
 # EREN.OS
 
-The first visual prototype of a desktop-inspired developer portfolio.
+My personal developer portfolio, designed as a browser-based desktop.
 
-## Local preview
+**Live site:** https://eren123h.github.io/portfolio/
 
-Requires Node.js 20.19+ or a supported newer LTS release.
+Instead of a single scrolling page, visitors explore the portfolio through desktop apps opened from a dock: projects, a terminal, an about page, skills and my resume.
+
+## What's inside
+
+- **Projects:** Selected work with screenshots, short descriptions, technology tags and links to each GitHub repository.
+- **Terminal:** A simulated terminal with `help`, `about`, `projects`, `skills` and `clear` commands, plus command history with the arrow keys. Commands only return portfolio text; visitor input is never executed.
+- **About:** Education, internships and contact links.
+- **Skills:** Technologies grouped by area, each backed by the project or internship where it was used. No made-up proficiency percentages.
+- **Resume:** A preview of my CV with a link to the PDF.
+- **Contact card:** A floating envelope that opens email, LinkedIn and GitHub links.
+
+## Accessibility and performance
+
+- Fully usable with the keyboard: focus stays inside the open window and Escape closes it.
+- Respects the device's reduced-motion setting.
+- Apps open full-screen on mobile instead of as small windows.
+- No backend, external font requests or third-party APIs. The site is fully static.
+
+## Tech stack
+
+React 19, TypeScript, Vite, Tailwind CSS, Motion and Lucide icons. Deployed to GitHub Pages with GitHub Actions.
+
+## Running locally
+
+Requires Node.js 20.19 or newer.
 
 ```sh
 npm ci
-npm run dev
+npm run dev      # development server at http://127.0.0.1:5173/
+npm test         # terminal command tests
+npm run build    # type check and production build
 ```
 
-Open the local URL printed by Vite, normally http://127.0.0.1:5173/.
+Every push to `main` runs the tests, builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
 
-```sh
-npm run build
-npm run preview
+## Project structure
+
+```
+src/
+├── components/   # Desktop, menu bar, dock, windows, astronaut and contact card
+├── apps/         # Content of each app, including the terminal
+├── data/         # Profile, projects, experience and skills (shared with the terminal)
+└── styles.css    # Design tokens, wallpaper and responsive styles
+public/
+├── projects/     # Project screenshots
+└── resume/       # CV and its preview image
 ```
 
-The production output is in `dist/` and uses `/portfolio/` as its base path. The development server keeps relative paths for local use.
-
-## GitHub Pages
-
-The `.github/workflows/deploy.yml` workflow runs tests, builds the application and publishes `dist/` when `main` changes. GitHub Pages must use **GitHub Actions** as its source. The public URL is https://eren123h.github.io/portfolio/.
-
-Only the Vite build output is published.
-
-## Prototype scope
-
-- Brief, skippable startup screen with a replaceable EU text placeholder.
-- CSS blue-purple wallpaper, light glass menu bar and seven dock apps.
-- Welcome actions open Projects and Terminal.
-- Terminal opens with a Turkish command guide. Supports `help`, `about`, `projects`, `skills`, `clear`, Enter to submit, and Up/Down command history with draft restoration. Commands return local portfolio text only; user input is never executed as code or shell commands. Terminal history resets when its window is closed.
-- One active app window at a time; close using the red control or Escape.
-- Keyboard focus remains inside the open window and returns on close.
-- Full-screen app presentation on mobile; reduced motion follows device preferences.
-- A lightweight SVG astronaut floats and waves beside the welcome view. Its greeting appears briefly on startup; animation can be paused and respects reduced motion preferences. On smaller screens it moves below the welcome content to keep text and controls clear.
-- A floating envelope opens a light glass contact card with verified email, LinkedIn and GitHub links. Hover/focus opens its flap; the initial drift lasts under five seconds. The card supports keyboard use, Escape, outside-click dismissal and reduced motion, and stays inside the viewport. On smaller screens the envelope sits beside the astronaut below the welcome content.
-
-Portfolio content now comes from the user-provided CV and the existing `eren123H/portfolio` repository. Projects include four original screenshots, descriptions, technology tags and verified public repository links. About includes education, two internships and professional contact links. Skills are grouped with supporting work; Resume offers the original PDF and a page preview. See `docs/content-sources.md` for provenance.
-
-The EU logo is still a replaceable placeholder. Yellow and green window controls are decorative. Minimize, maximize, dragging, multiple windows and editable settings are outside this milestone.
-
-Run `npm test` for the terminal command tests and `npm run build` for TypeScript and the production build.
-
-## Source layout
-
-- `src/components/Desktop.tsx`: menu bar, welcome view and dock.
-- `src/components/AppWindow.tsx`: reusable dialog and keyboard handling.
-- `src/components/Logo.tsx`: replaceable logo placeholder.
-- `src/apps/AppContent.tsx`: individual application previews.
-- `src/data/apps.ts`: application metadata.
-- `src/data/portfolio.ts`: shared profile, projects, experience and skills, also used by Terminal.
-- `public/projects/`: project images from the existing portfolio.
-- `public/resume/`: user-provided CV and its page preview.
-- `src/styles.css`: visual tokens, wallpaper and responsive styling.
-
-No backend, external font requests, AI integration or GitHub API is used.
+Content sources are documented in `docs/content-sources.md`.
