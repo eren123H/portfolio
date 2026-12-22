@@ -6,7 +6,7 @@ Verified on 2026-10-16. Content is stored locally in `src/data/portfolio.ts`; th
 - Existing portfolio: https://github.com/eren123H/portfolio/blob/main/index.html (content blob SHA `711fdd85c39d0acd850cdb6aedb2a6576b52ceea`). Used for repository links, team attribution for the national-team analysis and the project screenshot captions.
 - Project screenshots: `public/projects/` (originally taken from the earlier static version of this portfolio). Stored locally, with original dimensions and file data preserved.
 
-All four linked project repositories were confirmed public. Titanic and the data mining work are one project. SCA Social describes planning, documentation and conceptual research; it is not represented as a shipped AI system.
+The three linked project repositories are public (checked on 2026-12-22). SCA Social describes planning, documentation and conceptual research; it is not represented as a shipped AI system.
 
 AI Workforce (added 2026-12-22) links to its live demo, https://ai-workforce-two-ashy.vercel.app, because its repository is private. Its screenshot shows the demo shop, whose data is made up.
 
