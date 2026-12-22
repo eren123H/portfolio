@@ -7,7 +7,13 @@ import {
   MapPin,
 } from "lucide-react";
 import { apps, type AppId } from "../data/apps";
-import { experiences, profile, projects, skillGroups } from "../data/portfolio";
+import {
+  experiences,
+  profile,
+  projectLink,
+  projects,
+  skillGroups,
+} from "../data/portfolio";
 import { TerminalApp } from "./terminal/TerminalApp";
 import "./PortfolioContent.css";
 
@@ -82,10 +88,10 @@ export function AppContent({
             <article className="project-card" key={project.id}>
               <a
                 className="project-screenshot"
-                href={project.repository}
+                href={projectLink(project).href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${project.title} GitHub reposunu incele`}
+                aria-label={`${project.title}: ${projectLink(project).label}`}
               >
                 <img
                   src={project.image}
@@ -116,11 +122,11 @@ export function AppContent({
                 </ul>
                 <a
                   className="portfolio-text-link"
-                  href={project.repository}
+                  href={projectLink(project).href}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub’da incele
+                  {projectLink(project).label}
                   <ArrowUpRight size={13} />
                 </a>
               </div>

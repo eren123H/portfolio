@@ -4,7 +4,7 @@ import {
   runTerminalCommand,
   terminalCommands,
 } from "../.test-build/apps/terminal/commands.js";
-import { projects, skillGroups } from "../.test-build/data/portfolio.js";
+import { projectLink, projects, skillGroups } from "../.test-build/data/portfolio.js";
 import { existsSync } from "node:fs";
 
 test("help documents every supported command", () => {
@@ -38,13 +38,13 @@ test("about uses the confirmed introductory copy", () => {
   assert.ok(result.lines.includes("IT • Yazılım Geliştirme • Veri Analizi"));
 });
 
-test("projects includes the five verified projects and source repository links", () => {
+test("projects includes the six verified projects and their links", () => {
   const result = runTerminalCommand("projects");
   assert.equal(result.type, "output");
-  assert.equal(projects.length, 5);
+  assert.equal(projects.length, 6);
   for (const project of projects) {
     assert.ok(result.lines.includes(project.title));
-    assert.ok(result.lines.includes(project.repository));
+    assert.ok(result.lines.includes(projectLink(project).href));
     assert.ok(
       existsSync(new URL(`../public/${project.image}`, import.meta.url)),
     );

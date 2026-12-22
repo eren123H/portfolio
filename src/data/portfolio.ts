@@ -47,6 +47,25 @@ export const experiences = [
 
 export const projects = [
   {
+    id: "ai-workforce",
+    title: "AI Workforce",
+    category: "E-ticaret · Full-stack",
+    summary:
+      "Küçük mağazalar için e-ticaret paneli. Satış panosu, sipariş takibi, satış hızına göre stok uyarısı ve Gemini ile ürün metni yazan bir SEO aracı içeriyor. Yapay zekâ metinleri kodla kontrol edilip kullanıcı onayına sunuluyor. Örnek verili mağaza hesap açmadan gezilebiliyor.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Gemini API",
+      "Tailwind CSS",
+    ],
+    demo: "https://ai-workforce-two-ashy.vercel.app",
+    image: "./projects/ai-workforce.webp",
+    imageAlt:
+      "AI Workforce satış panosu: ciro, sipariş sayısı ve günlük ciro grafiği",
+    imageCaption: "Örnek mağazanın satış panosu",
+  },
+  {
     id: "helpdesk",
     title: "IT Help Desk System",
     category: "Kurumsal IT · Full-stack",
@@ -115,6 +134,13 @@ export const projects = [
     imageCaption: "Özgün notebook çıktısı",
   },
 ] as const;
+
+/** Where a project card leads: the live demo if there is one, else the repository. */
+export function projectLink(project: (typeof projects)[number]) {
+  return "demo" in project
+    ? { href: project.demo, label: "Canlı demoyu aç" }
+    : { href: project.repository, label: "GitHub’da incele" };
+}
 
 export const skillGroups = [
   {

@@ -1,6 +1,7 @@
 import {
   experiences,
   profile,
+  projectLink,
   projects,
   skillGroups,
 } from "../../data/portfolio.js";
@@ -72,7 +73,7 @@ export function runTerminalCommand(input: string): CommandResult {
             project.title,
             project.summary,
             project.technologies.join(" · "),
-            project.repository,
+            projectLink(project).href,
             "",
           ]),
         ],

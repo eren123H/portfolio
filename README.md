@@ -8,7 +8,7 @@ Instead of a single scrolling page, visitors explore the portfolio through deskt
 
 ## What's inside
 
-- **Projects:** Selected work with screenshots, short descriptions, technology tags and links to each GitHub repository.
+- **Projects:** Selected work with screenshots, short descriptions, technology tags and a link to the GitHub repository or live demo.
 - **Terminal:** A simulated terminal with `help`, `about`, `projects`, `skills` and `clear` commands, plus command history with the arrow keys. Commands only return portfolio text; visitor input is never executed.
 - **About:** Education, internships and contact links.
 - **Skills:** Technologies grouped by area, each backed by the project or internship where it was used. No made-up proficiency percentages.
