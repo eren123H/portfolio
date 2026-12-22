@@ -10,4 +10,6 @@ The three linked project repositories are public (checked on 2026-12-22). SCA So
 
 AI Workforce (added 2026-12-22) links to its live demo, https://ai-workforce-two-ashy.vercel.app, because its repository is private. Its screenshot shows the demo shop, whose data is made up.
 
+Randevu Defteri (added 2026-12-22) links to its live demo, https://randevu-defteri-smoky.vercel.app, because its code is not on GitHub. Visitors can use the read-only demo account shown on its sign-in screen. Its screenshot shows made-up sample data.
+
 Professional contact links come from the supplied CV and existing portfolio. The public profile view shows city, email, GitHub and LinkedIn. The unchanged PDF also retains the original contact details.

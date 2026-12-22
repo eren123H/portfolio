@@ -66,6 +66,25 @@ export const projects = [
     imageCaption: "Örnek mağazanın satış panosu",
   },
   {
+    id: "randevu-defteri",
+    title: "Randevu Defteri",
+    category: "Berber randevusu · Full-stack",
+    summary:
+      "Berberler için telefonda da çalışan randevu ve kasa defteri. Gün, hafta ve ay takvimi, boş saat önerisi, nakit ve veresiye takibi, yazarak ya da konuşarak randevu ekleme içeriyor. Kayıtlar satır bazlı erişim kurallarıyla korunuyor. Hazır verili deneme hesabıyla gezilebiliyor.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL / RLS",
+      "Playwright",
+    ],
+    demo: "https://randevu-defteri-smoky.vercel.app",
+    image: "./projects/randevu-defteri.webp",
+    imageAlt:
+      "Randevu Defteri hafta takvimi: günlere dağılmış saç ve sakal randevuları",
+    imageCaption: "Örnek verili hafta takvimi",
+  },
+  {
     id: "helpdesk",
     title: "IT Help Desk System",
     category: "Kurumsal IT · Full-stack",
