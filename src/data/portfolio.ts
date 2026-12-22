@@ -104,15 +104,16 @@ export const projects = [
   },
   {
     id: "national-team",
-    title: "Türkiye A Milli Takımı Veri Analizi",
-    category: "Veri analizi · Ekip projesi",
+    title: "Milli Takımın 635 Maçı",
+    category: "Veri analizi · SQL",
     summary:
-      "635 maçın verisini rakip, ay, stadyum ve teknik direktör bazında PivotTable ve grafiklerle inceleyen ekip çalışması. Performans özetleri Excel dashboard’u ve PowerPoint sunumunda bir araya getirildi.",
-    technologies: ["Excel", "PivotTable", "Dashboard", "PowerPoint"],
-    repository: "https://github.com/eren123H/Veri-Analizi",
+      "A Milli Takım’ın 1923-2024 arasındaki 635 maçını SQL ile inceleyen etkileşimli site. İç saha avantajı, rakip gücüne göre teknik direktörler ve en iyi dönemler gibi soruları cevaplıyor; her grafiğin altında onu üreten SQL sorgusu var. Excel’de yaptığımız ekip çalışmasından yola çıktım.",
+    technologies: ["Python / pandas", "SQL / DuckDB", "TypeScript", "Vite"],
+    demo: "https://eren123h.github.io/milli-takim-635/",
     image: "./projects/milli-takim.webp",
-    imageAlt: "Milli Takım analizi sunumundan aylık galibiyet oranları grafiği",
-    imageCaption: "Özgün sunumdan grafik",
+    imageAlt:
+      "Milli takımın 635 maçını galibiyet ve mağlubiyet çizgileriyle gösteren şerit grafik",
+    imageCaption: "Her çizgi bir maç",
   },
   {
     id: "payroll",
