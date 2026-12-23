@@ -38,10 +38,10 @@ test("about uses the confirmed introductory copy", () => {
   assert.ok(result.lines.includes("IT • Yazılım Geliştirme • Veri Analizi"));
 });
 
-test("projects includes the five verified projects and their links", () => {
+test("projects includes the six verified projects and their links", () => {
   const result = runTerminalCommand("projects");
   assert.equal(result.type, "output");
-  assert.equal(projects.length, 5);
+  assert.equal(projects.length, 6);
   for (const project of projects) {
     assert.ok(result.lines.includes(project.title));
     assert.ok(result.lines.includes(projectLink(project).href));

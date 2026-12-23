@@ -85,6 +85,19 @@ export const projects = [
     imageCaption: "Örnek verili hafta takvimi",
   },
   {
+    id: "sini-qr-menu",
+    title: "Sini QR Menü",
+    category: "Restoran · Full-stack",
+    summary:
+      "Restoranlar için QR menü ve sipariş sistemi. Müşteri masadaki kodu okutup üç dilde menüyü geziyor, alerjene göre süzüyor ve sipariş veriyor; sipariş mutfak ekranına düşüyor. Menü, masa ve rapor yönetimi panelden yapılıyor. Panel, örnek verili salt okunur deneme hesabıyla gezilebiliyor.",
+    technologies: ["Preact", "Vite", "Supabase", "PostgreSQL", "Playwright"],
+    demo: "https://sini-qr-menu.vercel.app/?demo",
+    image: "./projects/sini-qr-menu.webp",
+    imageAlt:
+      "Sini QR Menü açılış ekranı: mavi pötikare örtü üzerinde yemek tabaklarıyla dolu dönen sini",
+    imageCaption: "Kaydırdıkça dönen açılış ekranı",
+  },
+  {
     id: "helpdesk",
     title: "IT Help Desk System",
     category: "Kurumsal IT · Full-stack",

@@ -14,4 +14,6 @@ Randevu Defteri (added 2026-12-22) links to its live demo, https://randevu-defte
 
 Milli Takımın 635 Maçı (updated 2026-12-23) replaces the earlier Excel-only card and links to its live site, https://eren123h.github.io/milli-takim-635/ (code: https://github.com/eren123H/milli-takim-635). It grew out of the team project at https://github.com/eren123H/Veri-Analizi, which the card text credits. Its screenshot is the opening view of that site.
 
+Sini QR Menü (added 2026-12-23) links to its live demo, https://sini-qr-menu.vercel.app/?demo, because its code is not on GitHub. The restaurant is fictional. Visitors can browse the menu and open the staff panel with a read-only demo account that shows made-up data and saves nothing. Its screenshot is the opening view of that site.
+
 Professional contact links come from the supplied CV and existing portfolio. The public profile view shows city, email, GitHub and LinkedIn. The unchanged PDF also retains the original contact details.
